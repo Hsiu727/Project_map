@@ -1,0 +1,27 @@
+{
+  "probe_dir": "data/probe",
+  "truth_dir": "data/truth",
+  "probe_file_count": 8,
+  "truth_file_count": 12,
+  "probe_sample_count": 431,
+  "truth_sample_count": 92244,
+  "max_diff_ms": 10000,
+  "written_rows": 431,
+  "skipped_rows": 0,
+  "timestamp_diff_ms": {
+    "count": 431,
+    "min": 0.0,
+    "max": 3537.0,
+    "avg": 457.2853828306265
+  },
+  "distance_m": {
+    "count": 407,
+    "min": 20.763202187083056,
+    "max": 1589.7880690539187,
+    "avg": 372.7381021322506
+  },
+  "analysis_valid_rows": 407,
+  "within_probe_accuracy_count": 407,
+  "within_probe_accuracy_rate": 1.0,
+  "output_csv": "merged_probe_truth_by_timestamp.csv"
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "appType": "probe",
+  "appName": "CellIDTracker",
+  "appPackage": "com.example.cellidtracker",
+  "appVersionName": "1.0",
+  "deviceIdentifier": "samsung_SM-G9910_o1q",
+  "sessionId": "20260412_212159_048",
+  "startedAtMillis": 1776000119048,
+  "endedAtMillis": 1776000119494,
+  "exportedAtMillis": 1776000119501,
+  "samples": []
+}

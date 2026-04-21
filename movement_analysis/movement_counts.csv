@@ -1,0 +1,6 @@
+movementClass,count
+fast_move,6
+medium_move,25
+slow_move,87
+stationary,311
+unknown,2
